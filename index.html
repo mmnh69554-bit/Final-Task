@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصات التعلم الإلكتروني</title>
+<style>
+body { font-family: Arial, sans-serif; text-align: center; background: #f0f0f0; margin: 0; padding: 0; }
+header { background: #4CAF50; color: white; padding: 20px; }
+h1 { color: #333; }
+p { color: #555; font-size: 18px; }
+button { background: #4CAF50; color: white; padding: 10px 20px; border: none; cursor: pointer; margin: 5px; border-radius: 5px; }
+button:hover { background: #45a049; }
+footer { background: #333; color: white; padding: 10px; position: fixed; bottom: 0; width: 100%; }
+</style>
+</head>
+<body>
+<header>
+<h1>مرحباً بك في عالم التعلم الإلكتروني</h1>
+<p>اكتشف أفضل الدورات التعليمية</p>
+</header>
+<main>
+<h2 id="welcomeMsg">أهلاً بك!</h2>
+<p>استمتع بالتعلم عبر الإنترنت</p>
+<button onclick="sayHello()">اضغط للترحيب</button>
+<button onclick="changeColor()">تغيير اللون</button>
+<button onclick="hideShow()">إخفاء / إظهار</button>
+</main>
+<footer>
+<p>© 2026 منصات التعلم الإلكتروني</p>
+</footer>
+<script>
+function sayHello() {
+alert("مرحباً بك في منصات التعلم الإلكتروني!");
+}
+function changeColor() {
+document.body.style.background = "#ffe0b2";
+}
+function hideShow() {
+var msg = document.getElementById("welcomeMsg");
+if (msg.style.display === "none") {
+msg.style.display = "block";
+} else {
+msg.style.display = "none";
+}
+}
+</script>
+</body>
+</html>
